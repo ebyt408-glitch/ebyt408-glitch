@@ -89,3 +89,14 @@ Features:
 - Delete student records
 
 [View Project on GitHub](https://github.com/ebyt408-glitch/student-management-system)
+## Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+- Java
+- Git & GitHub
+- VS Code
+- WAMP Server
