@@ -73,3 +73,19 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## My Projects
+
+### Student Management System
+
+A web-based system developed for Ambo University, Woliso Campus.
+
+Technologies: HTML, CSS, JavaScript, PHP, MySQL.
+
+Features:
+- Register students
+- View student records
+- Search students
+- Edit student information
+- Delete student records
+
+[View Project on GitHub](https://github.com/ebyt408-glitch/student-management-system)
