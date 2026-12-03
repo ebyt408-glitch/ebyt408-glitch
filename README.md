@@ -1,6 +1,38 @@
 ## Hi there 👋
 
-<!--
+<!--Hi, I'm Ebise Temesgen 👋
+
+About Me
+
+I am an Information Technology student at Ambo University, Woliso Campus.
+
+I am passionate about Software Development and Web Development. I enjoy learning programming and building useful applications.
+
+My Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- Java
+
+My Current Project
+
+Student Management System
+
+A web-based application developed for Ambo University to manage student records.
+
+My Goals
+
+- Become a professional Software Developer
+- Improve my programming skills
+- Build real-world projects
+- Prepare for an internship
+
+Contact
+
+GitHub: "@ebyt408-glitch" (https://github.com/ebyt408-glitch)
 **ebyt408-glitch/ebyt408-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
